@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>السلة</title>
+<link rel="stylesheet" href="style/style.css">
+</head>
+<body data-page="cart">
+
+<header>
+  <div class="header-inner">
+    <div class="brand">عشق</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-key="nav.home">الرئيسية</a></li>
+        <li><a href="products.html" data-key="nav.products">المنتجات</a></li>
+        <li><a href="offers.html" data-key="nav.offers">العروض</a></li>
+        <li><a href="cart.html" data-key="nav.cart">السلة</a></li>
+      </ul>
+    </nav>
+    <div><button id="langToggle" class="lang-btn">EN</button></div>
+  </div>
+</header>
+
+<main class="container">
+  <h2 class="page-title">سلة التسوق</h2>
+
+  <div class="cart-items">
+    <div class="cart-item">
+      <img src="images/product1.jpg" alt="">
+      <div style="flex:1">
+        <h3>تيشيرت رجالي</h3>
+        <p>الكمية: 1</p>
+        <p>السعر: 299 جنيه</p>
+      </div>
+      <div style="text-align:left">
+        <p class="price">299 جنيه</p>
+      </div>
+    </div>
+
+    <div class="total right">
+      <p>المجموع: <strong>299 جنيه</strong></p>
+      <button id="checkoutBtn" class="btn" onclick="goToCheckout()">الدفع الآن</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>جميع الحقوق محفوظة © 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

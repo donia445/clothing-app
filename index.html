@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>الرئيسية</title>
+<link rel="stylesheet" href="style/style.css">
+</head>
+<body data-page="home">
+
+<header>
+  <div class="header-inner">
+    <div class="brand">عشق</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-key="nav.home">الرئيسية</a></li>
+        <li><a href="products.html" data-key="nav.products">المنتجات</a></li>
+        <li><a href="offers.html" data-key="nav.offers">العروض</a></li>
+        <li><a href="cart.html" data-key="nav.cart">السلة</a></li>
+        <li><a href="profile.html" data-key="nav.profile">حسابي</a></li>
+        <li><a href="contact.html" data-key="nav.contact">اتصل بنا</a></li>
+        <li><a href="branches.html" data-key="nav.branches">الفروع</a></li>
+      </ul>
+    </nav>
+    <div>
+      <button id="langToggle" class="lang-btn">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="banner">
+    <img src="images/bannerr.jpg" class="banner-fixed" alt="بنر">
+  </section>
+
+  <h2 class="latest-title center">أحدث الملابس</h2>
+
+  <section class="categories-row center">
+    <div class="cat-card">
+      <img src="images/cat_women.jpg" alt="">
+      <p class="cat-name">حريمي</p>
+    </div>
+    <div class="cat-card">
+      <img src="images/cat_men.jpg" alt="">
+      <p class="cat-name">رجالي</p>
+    </div>
+    <div class="cat-card">
+      <img src="images/cat_kids.jpg" alt="">
+      <p class="cat-name">أطفال</p>
+    </div>
+    <div class="cat-card">
+      <img src="images/cat_accessories.jpg" alt="">
+      <p class="cat-name">اكسسوارات</p>
+    </div>
+     <div class="cat-card">
+      <img src="images/cat_accessories.jpg" alt="">
+      <p class="cat-name">ميكب</p>
+    </div>
+  </section>
+
+  <h3 class="shopby-title center">تسوق حسب الفئات</h3>
+
+  <section class="products-grid">
+    <div class="product-card">
+      <img src="images/product1.jpg" alt="">
+      <h3>تيشيرت وردي</h3>
+      <p>100 جنيه</p>
+      <button class="btn" onclick="showDetail('تيشيرت وردي','100 جنيه','images/product1.jpg')">تفاصيل</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/product2.jpg" alt="">
+      <h3>قميص أزرق</h3>
+      <p>150 جنيه</p>
+      <button class="btn" onclick="showDetail('قميص أزرق','150 جنيه','images/product2.jpg')">تفاصيل</button>
+    </div>
+  </section>
+
+  <!-- product detail popup area (can appear on same page) -->
+  <div id="product-detail" style="display:none;margin-top:16px;max-width:900px;margin-left:auto;margin-right:auto;">
+    <div class="product-detail">
+      <img id="detail-img" src="" alt="">
+      <div class="product-info">
+        <h2 id="detail-name"></h2>
+        <p id="detail-price"></p>
+        <p class="desc-label">وصف المنتج</p>
+        <p>وصف افتراضي: منتج مريح وعالي الجودة.</p>
+        <div>
+          <button class="btn" onclick="addToCart()">اضافة للسلة</button>
+          <button class="btn secondary" onclick="closeDetail()">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>جميع الحقوق محفوظة © 2025</p>
+  <li><a href="branches.html" data-key="nav.branches">الفروع</a></li>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
